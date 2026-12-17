@@ -16,7 +16,8 @@ Tested with FreeCAD 1.1.4 (Flatpak), CalculiX 2.23, code_aster 18.1 (conda-forge
 Salome-Meca 2025.1 (SALOME 9, code_aster 17.4; Apptainer container), Debian 13.
 
 What changed in this version, in detail: [CHANGELOG.md](CHANGELOG.md).
-A slide presentation of both routes: [docs/presentation/index.html](docs/presentation/index.html).
+A slide presentation of both routes: [docs/presentation/index.html](docs/presentation/index.html)
+(PDF: [Multibody_FEM_in_FreeCAD.pdf](docs/presentation/Multibody_FEM_in_FreeCAD.pdf)).
 
 ---
 
@@ -347,7 +348,7 @@ FemMultibody/
       export.py  comm.py  salome_mesh.py  med_from_freecad.py  mbpost.py  runner.py  solver.py
 tests/                   run_tests.sh (CalculiX), run_aster_tests.py (code_aster), GUI tests
 examples/                bolted_joint.py (builds and solves the example), bolted_joint.FCStd
-docs/presentation/       HTML slides: both solver routes, AI calculating + human review
+docs/presentation/       HTML slides + PDF: both solver routes, AI calculating + human review
 ```
 
 License: LGPL-2.1-or-later (like FreeCAD).
