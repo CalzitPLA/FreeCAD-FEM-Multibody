@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no" ?>
+<package format="1" xmlns="https://wiki.freecad.org/Package_Metadata">
+  <name>Multibody FEM</name>
+  <description>Assemblies in the FEM workbench: every part keeps its own mesh and material; parts are joined by tie, contact or bolt connectors; solved in one CalculiX run, or exported through SALOME / Salome-Meca to code_aster.</description>
+  <version>0.1.0</version>
+  <date>2026-12-17</date>
+  <maintainer email="118506426+CalzitPLA@users.noreply.github.com">CalzitPLA</maintainer>
+  <license file="LICENSE">LGPL-2.1-or-later</license>
+  <url type="repository" branch="main">https://github.com/CalzitPLA/FreeCAD-FEM-Multibody</url>
+  <url type="bugtracker">https://github.com/CalzitPLA/FreeCAD-FEM-Multibody/issues</url>
+  <url type="readme">https://github.com/CalzitPLA/FreeCAD-FEM-Multibody/blob/main/README.md</url>
+  <icon>FemMultibody/Resources/icons/MB_Workbench.svg</icon>
+  <tag>FEM</tag>
+  <tag>CalculiX</tag>
+  <tag>code_aster</tag>
+  <tag>Salome-Meca</tag>
+  <tag>assembly</tag>
+  <tag>contact</tag>
+  <tag>bolt</tag>
+  <content>
+    <workbench>
+      <name>Multibody FEM</name>
+      <classname>None</classname>
+      <subdirectory>./FemMultibody</subdirectory>
+      <icon>Resources/icons/MB_Workbench.svg</icon>
+      <freecadmin>1.1.0</freecadmin>
+      <depend>FEM</depend>
+    </workbench>
+  </content>
+</package>
